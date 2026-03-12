@@ -1,0 +1,24 @@
+{
+  "questions": {
+    "1": {
+      "question": "What is Python?",
+      "options": ["A. Programming Language", "B. Snake", "C. Car", "D. Game"],
+      "answer": "A"
+    },
+    "2": {
+      "question": "Which is used for ML?",
+      "options": ["A. TensorFlow", "B. Excel", "C. Paint", "D. Word"],
+      "answer": "A"
+    },
+    "3": {
+      "question": "Which library is for data analysis?",
+      "options": ["A. NumPy", "B. Pandas", "C. Matplotlib", "D. All"],
+      "answer": "D"
+    },
+    "4":{
+        "question":"Which is best tool for study the PPT?",
+        "options":["A. Chatgpt","B. Gamma AI","C. Canva AI","D. All"],
+        "answer":"D"
+    }
+  }
+}
